@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+  </head>
+  <body>
+
+    <div class="main-wrapper">
+
+      <!-- Navigation -->
+      <nav>
+        <a href="/">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Header / Hero -->
+      <header>
+        <h1>Maxwell</h1>
+        <p>Front-End Developer &amp; UI Designer based in Austin, TX</p>
+      </header>
+
+      <main>
+
+        <!-- About Section -->
+        <section id="about">
+          <h2>About Me</h2>
+          <img
+            src="https://images.pexels.com/photos/8124213/pexels-photo-8124213.jpeg"
+            alt="Profile photo"
+            width="300"
+            height="300"
+          />
+          <p>
+            Hi! I'm Maxwell, a passionate front-end developer with 5+ years of experience
+            building clean, accessible, and user-friendly web applications. I love turning
+            ideas into beautiful digital experiences using HTML, CSS, JavaScript, and React.
+          </p>
+
+          <!-- Intro Video -->
+          <h3>Watch My Introduction</h3>
+          <video width="480" controls>
+            <source src="intro.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video.
+            <a href="intro.mp4">Download the video instead.</a>
+          </video>
+        </section>
+
+        <!-- Work Section -->
+        <section id="work">
+          <h2>My Work</h2>
+          <p>Here are some of the projects I have worked on:</p>
+
+          <ul>
+            <li>
+              Project 1 — Luma Dashboard
+              <span> | <a href="https://www.github.com/" target="_blank">View Project</a></span>
+            </li>
+            <li>
+              Project 2 — Verdant Brand Site
+              <span> | <a href="https://www.github.com/" target="_blank">View Project</a></span>
+            </li>
+            <li>
+              Project 3 — Pocketlist App
+              <span> | <a href="https://www.github.com/" target="_blank">View Project</a></span>
+            </li>
+            <li>
+              Project 4 — Nova E-Commerce Store
+              <span> | <a href="https://www.github.com/" target="_blank">View Project</a></span>
+            </li>
+            <li>
+              Project 5 — Weather Tracker
+              <span> | <a href="https://www.github.com/" target="_blank">View Project</a></span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume">
+          <h2>My Resume</h2>
+          <p>A summary of my experience and education:</p>
+
+          <!-- Experience Table -->
+          <h3>Work Experience</h3>
+          <table border="1" cellpadding="8" cellspacing="0">
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th>Role</th>
+                <th>Company</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2022 – Present</td>
+                <td>Senior Front-End Developer</td>
+                <td>Nova Labs, Austin TX</td>
+              </tr>
+              <tr>
+                <td>2020 – 2022</td>
+                <td>UI Developer</td>
+                <td>Pixel Studio, Remote</td>
+              </tr>
+              <tr>
+                <td>2018 – 2020</td>
+                <td>Junior Web Developer</td>
+                <td>Blueshift Agency, Chicago IL</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+
+          <!-- Education Table -->
+          <h3>Education</h3>
+          <table border="1" cellpadding="8" cellspacing="0">
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th>Degree</th>
+                <th>Institution</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2018</td>
+                <td>B.Sc. Computer Science</td>
+                <td>University of Illinois</td>
+              </tr>
+              <tr>
+                <td>2016</td>
+                <td>A.A. Graphic Design</td>
+                <td>Columbia College, Chicago</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <a href="resume.pdf" download>Download My Full Resume</a>
+        </section>
+
+        <!-- Contact Section with HTML Form -->
+        <section id="contact">
+          <h2>Contact Me</h2>
+          <p>Have a project in mind? Fill out the form below and I'll get back to you!</p>
+
+          <form action="#" method="post">
+
+            <label for="fname">First Name:</label><br />
+            <input type="text" id="fname" name="fname" placeholder="Jane" required /><br /><br />
+
+            <label for="lname">Last Name:</label><br />
+            <input type="text" id="lname" name="lname" placeholder="Doe" required /><br /><br />
+
+            <label for="email">Email Address:</label><br />
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required /><br /><br />
+
+            <label for="project-type">Project Type:</label><br />
+            <select id="project-type" name="project-type">
+              <option value="" disabled selected>Select a type...</option>
+              <option value="website">Website Design &amp; Development</option>
+              <option value="app">Web Application</option>
+              <option value="design">UI/UX Design Only</option>
+              <option value="consulting">Consulting / Code Review</option>
+              <option value="other">Other</option>
+            </select><br /><br />
+
+            <label for="message">Message:</label><br />
+            <textarea id="message" name="message" rows="5" cols="40" placeholder="Tell me about your project..." required></textarea><br /><br />
+
+            <input type="checkbox" id="newsletter" name="newsletter" value="yes" />
+            <label for="newsletter">Subscribe to my newsletter</label><br /><br />
+
+            <button type="submit">Send Message</button>
+
+          </form>
+        </section>
+
+      </main>
+
+      <!-- Footer -->
+      <footer>
+        <p>&copy; 2026 Maxwell Gatonye</p>
+        <a href="https://www.linkedin.com/in/maxwellgatonye" target="_blank">LinkedIn</a> |
+        <a href="https://www.github.com/maxwise" target="_blank">GitHub</a> |
+        <a href="mailto:Maxwell@maxwellgatonye.dev">Maxwell@maxwellgatonye.dev</a>
+      </footer>
+
+    </div>
+
+  </body>
+</html>
